@@ -1,7 +1,7 @@
 {
   "name": "drinking-water-and-sanitation",
   "title": "Access to Drinking Water and Sanitation by Country",
-  "description": "The share of people with safely managed or at least basic drinking water and toilets, by country, since 2000. WHO and UNICEF estimate that about 350 million people used no toilet in 2024, down from 1.3 billion in 2000.",
+  "description": "About 350 million people used no toilet in 2024, down from 1.3 billion in 2000, and most of the fall was in India. Share of people with at least basic drinking water and toilets in 214 countries and territories since 2000, and with safely managed ones in 157. WHO and UNICEF estimates.",
   "keywords": [
     "access to drinking water by country",
     "access to sanitation by country",
@@ -561,7 +561,10 @@
           "step": 26
         },
         "padding": {
-          "right": 10
+          "left": 5,
+          "right": 10,
+          "top": 5,
+          "bottom": 8
         },
         "transform": [
           {
