@@ -1,0 +1,601 @@
+region,region_code,year,area,population,safely_managed_water_pct,at_least_basic_water_pct,safely_managed_sanitation_pct,at_least_basic_sanitation_pct,open_defecation_pct
+World,WLD,2000,total,6161497476,61.25,80.61,31.29,54.77,21.96
+World,WLD,2001,total,6244705107,61.48,80.95,31.71,55.59,21.23
+World,WLD,2002,total,6327136548,61.80,81.58,31.74,57.34,19.99
+World,WLD,2003,total,6409321563,62.13,82.08,32.82,58.42,19.32
+World,WLD,2004,total,6492379354,62.46,82.58,33.97,59.56,18.61
+World,WLD,2005,total,6575490744,62.81,83.87,35.12,60.72,17.89
+World,WLD,2006,total,6659606683,63.13,84.33,36.31,61.90,17.07
+World,WLD,2007,total,6744059153,63.45,84.79,37.58,63.09,16.35
+World,WLD,2008,total,6830102408,63.76,85.25,38.86,64.30,15.61
+World,WLD,2009,total,6916197919,64.29,85.69,40.16,65.49,14.88
+World,WLD,2010,total,7000958339,64.82,86.13,41.48,66.68,14.15
+World,WLD,2011,total,7086820373,65.32,86.48,42.77,67.77,13.51
+World,WLD,2012,total,7176609206,65.89,86.90,44.13,68.95,12.78
+World,WLD,2013,total,7265492765,66.47,87.31,45.53,70.24,12.05
+World,WLD,2014,total,7353579155,67.06,87.71,46.94,71.42,11.32
+World,WLD,2015,total,7441161250,67.65,88.12,48.39,72.61,10.64
+World,WLD,2016,total,7528354948,68.24,88.52,49.85,73.79,9.86
+World,WLD,2017,total,7613964658,68.82,88.87,51.32,74.87,9.27
+World,WLD,2018,total,7696341789,69.39,89.27,52.78,76.03,8.54
+World,WLD,2019,total,7777340579,69.95,89.65,54.24,77.17,7.82
+World,WLD,2020,total,7853924528,70.48,90.02,55.19,78.28,7.10
+World,WLD,2021,total,7919937187,71.00,90.42,56.11,79.35,6.39
+World,WLD,2022,total,7989371865,71.51,90.86,57.03,80.45,5.71
+World,WLD,2023,total,8064119179,71.99,91.22,57.80,81.55,4.94
+World,WLD,2024,total,8142081411,73.67,91.45,58.50,82.16,4.34
+World,WLD,2000,urban,2886021158,83.44,94.97,48.18,76.98,5.14
+World,WLD,2001,urban,2954040115,83.35,95.01,48.06,77.29,4.95
+World,WLD,2002,urban,3026015070,83.26,95.06,46.91,77.96,4.58
+World,WLD,2003,urban,3099780958,83.17,95.12,47.59,78.29,4.43
+World,WLD,2004,urban,3172571077,83.09,95.18,48.36,78.65,4.27
+World,WLD,2005,urban,3245616406,83.05,95.23,49.15,79.05,4.10
+World,WLD,2006,urban,3321330067,82.98,95.29,49.99,79.48,3.94
+World,WLD,2007,urban,3400053460,82.91,95.35,50.95,79.96,3.76
+World,WLD,2008,urban,3475176074,82.83,95.40,51.92,80.44,3.59
+World,WLD,2009,urban,3553123941,82.75,95.46,52.90,80.94,3.42
+World,WLD,2010,urban,3623728850,82.67,95.51,53.91,81.44,3.25
+World,WLD,2011,urban,3717675799,82.67,95.55,54.94,81.96,3.08
+World,WLD,2012,urban,3797760520,82.71,95.61,56.02,82.51,2.89
+World,WLD,2013,urban,3882238055,82.79,95.67,57.12,83.08,2.71
+World,WLD,2014,urban,3964268104,82.87,95.74,58.25,83.66,2.52
+World,WLD,2015,urban,4049948298,82.96,95.81,59.43,84.26,2.33
+World,WLD,2016,urban,4132737222,83.05,95.89,60.60,84.85,2.14
+World,WLD,2017,urban,4212098557,83.14,95.96,61.78,85.46,1.94
+World,WLD,2018,urban,4290933579,83.22,96.05,62.95,86.06,1.75
+World,WLD,2019,urban,4366327457,83.30,96.13,64.12,86.65,1.56
+World,WLD,2020,urban,4433080340,83.36,96.20,64.55,87.22,1.38
+World,WLD,2021,urban,4499364182,83.40,96.26,64.97,87.79,1.19
+World,WLD,2022,urban,4559869319,83.44,96.33,65.39,88.38,1.02
+World,WLD,2023,urban,4621918656,83.46,96.39,65.66,89.00,0.77
+World,WLD,2024,urban,4687224876,83.41,96.43,65.83,89.17,0.69
+World,WLD,2000,rural,3275476318,41.97,68.78,16.61,33.86,36.65
+World,WLD,2001,rural,3290664992,42.13,69.16,17.24,34.77,35.72
+World,WLD,2002,rural,3301121478,42.44,69.81,18.05,36.72,34.33
+World,WLD,2003,rural,3309540605,42.75,70.48,19.22,38.17,33.45
+World,WLD,2004,rural,3319808277,43.06,71.15,20.45,39.70,32.46
+World,WLD,2005,rural,3329874338,43.39,72.38,21.66,41.30,31.43
+World,WLD,2006,rural,3338276616,43.71,73.04,22.92,42.90,30.37
+World,WLD,2007,rural,3344005693,44.02,73.71,24.23,44.52,29.34
+World,WLD,2008,rural,3354926334,44.33,74.38,25.56,46.18,28.23
+World,WLD,2009,rural,3363073978,45.11,75.04,26.92,47.82,27.14
+World,WLD,2010,rural,3377229489,45.89,75.71,28.31,49.49,26.00
+World,WLD,2011,rural,3369144574,46.63,76.23,29.66,50.94,25.13
+World,WLD,2012,rural,3378848686,47.43,76.86,31.09,52.58,24.00
+World,WLD,2013,rural,3383254710,48.24,77.48,32.59,54.25,22.87
+World,WLD,2014,rural,3389311051,49.06,78.11,34.07,55.90,21.71
+World,WLD,2015,rural,3391212952,49.89,78.73,35.59,57.54,20.55
+World,WLD,2016,rural,3395617726,50.73,79.35,37.15,59.21,19.31
+World,WLD,2017,rural,3401866101,51.57,80.00,38.74,60.91,18.21
+World,WLD,2018,rural,3405408210,52.43,80.63,40.31,62.57,16.97
+World,WLD,2019,rural,3411013122,53.27,81.25,41.91,64.24,15.71
+World,WLD,2020,rural,3420844188,54.11,81.89,43.29,65.91,14.40
+World,WLD,2021,rural,3420573005,54.95,82.62,44.65,67.51,13.13
+World,WLD,2022,rural,3429502546,55.81,83.42,46.03,69.17,11.84
+World,WLD,2023,rural,3442200523,56.64,84.09,47.28,70.84,10.43
+World,WLD,2024,rural,3454856535,60.40,84.50,48.50,71.95,9.20
+Sub-Saharan Africa,SSF,2000,total,680768792,17.86,45.26,15.80,21.88,31.91
+Sub-Saharan Africa,SSF,2001,total,699215347,18.11,46.03,16.00,22.17,31.31
+Sub-Saharan Africa,SSF,2002,total,718276009,18.52,46.88,16.32,22.63,30.67
+Sub-Saharan Africa,SSF,2003,total,737918076,18.94,47.76,16.67,23.11,30.02
+Sub-Saharan Africa,SSF,2004,total,758237956,19.41,48.66,17.02,23.61,29.38
+Sub-Saharan Africa,SSF,2005,total,779233636,19.92,49.60,17.43,24.23,28.67
+Sub-Saharan Africa,SSF,2006,total,800828364,20.46,50.56,17.85,24.84,27.95
+Sub-Saharan Africa,SSF,2007,total,823124982,21.02,51.49,18.26,25.47,27.27
+Sub-Saharan Africa,SSF,2008,total,846224198,21.63,52.48,18.70,26.13,26.55
+Sub-Saharan Africa,SSF,2009,total,869926373,22.27,53.47,19.12,26.80,25.82
+Sub-Saharan Africa,SSF,2010,total,894259855,22.94,54.47,19.55,27.49,25.09
+Sub-Saharan Africa,SSF,2011,total,919112234,23.37,55.30,19.83,27.94,24.89
+Sub-Saharan Africa,SSF,2012,total,944523292,24.07,56.28,20.25,28.64,24.18
+Sub-Saharan Africa,SSF,2013,total,970746312,24.80,57.26,20.67,29.35,23.48
+Sub-Saharan Africa,SSF,2014,total,997426231,25.57,58.25,21.09,30.08,22.76
+Sub-Saharan Africa,SSF,2015,total,1024659421,26.37,59.22,21.60,30.83,22.03
+Sub-Saharan Africa,SSF,2016,total,1052166739,27.16,60.16,22.09,31.56,21.31
+Sub-Saharan Africa,SSF,2017,total,1080208893,27.95,61.13,22.62,32.36,20.45
+Sub-Saharan Africa,SSF,2018,total,1109196428,28.81,62.08,23.13,33.08,19.76
+Sub-Saharan Africa,SSF,2019,total,1138472475,29.66,63.01,23.64,33.83,19.06
+Sub-Saharan Africa,SSF,2020,total,1168133785,30.37,63.93,24.16,34.59,18.37
+Sub-Saharan Africa,SSF,2021,total,1198069722,30.92,64.84,24.74,35.38,17.66
+Sub-Saharan Africa,SSF,2022,total,1228187451,31.44,65.72,25.34,36.26,17.01
+Sub-Saharan Africa,SSF,2023,total,1258809472,31.93,66.67,25.62,36.60,16.09
+Sub-Saharan Africa,SSF,2024,total,1289936286,32.42,67.54,25.91,37.11,15.46
+Sub-Saharan Africa,SSF,2000,urban,222341560,42.52,76.87,22.70,35.83,9.83
+Sub-Saharan Africa,SSF,2001,urban,231612087,42.44,77.00,22.77,35.96,9.67
+Sub-Saharan Africa,SSF,2002,urban,241362520,42.69,77.32,23.01,36.39,9.49
+Sub-Saharan Africa,SSF,2003,urban,251615745,42.95,77.69,23.28,36.86,9.30
+Sub-Saharan Africa,SSF,2004,urban,262434870,43.33,78.07,23.58,37.37,9.10
+Sub-Saharan Africa,SSF,2005,urban,273707881,43.74,78.47,23.91,37.95,8.87
+Sub-Saharan Africa,SSF,2006,urban,285432529,44.17,78.89,24.26,38.56,8.64
+Sub-Saharan Africa,SSF,2007,urban,297158480,44.63,79.31,24.65,39.22,8.40
+Sub-Saharan Africa,SSF,2008,urban,309916049,45.12,79.72,25.02,39.84,8.19
+Sub-Saharan Africa,SSF,2009,urban,322650711,45.64,80.14,25.36,40.50,7.97
+Sub-Saharan Africa,SSF,2010,urban,335639597,46.19,80.56,25.70,41.17,7.76
+Sub-Saharan Africa,SSF,2011,urban,349043783,46.53,80.84,25.96,41.73,7.71
+Sub-Saharan Africa,SSF,2012,urban,362881315,47.15,81.28,26.32,42.42,7.49
+Sub-Saharan Africa,SSF,2013,urban,377407749,47.81,81.72,26.69,43.13,7.27
+Sub-Saharan Africa,SSF,2014,urban,392554289,48.51,82.17,27.07,43.87,7.03
+Sub-Saharan Africa,SSF,2015,urban,408204795,49.25,82.62,27.64,44.65,6.80
+Sub-Saharan Africa,SSF,2016,urban,424060257,49.96,83.06,28.19,45.39,6.57
+Sub-Saharan Africa,SSF,2017,urban,440453498,50.64,83.49,28.75,46.20,6.26
+Sub-Saharan Africa,SSF,2018,urban,457617207,51.44,83.97,29.32,46.93,6.04
+Sub-Saharan Africa,SSF,2019,urban,474823892,52.23,84.39,29.91,47.68,5.83
+Sub-Saharan Africa,SSF,2020,urban,492567640,52.67,84.82,30.51,48.44,5.62
+Sub-Saharan Africa,SSF,2021,urban,510964320,52.70,85.25,31.17,49.20,5.40
+Sub-Saharan Africa,SSF,2022,urban,530034463,52.74,85.68,31.86,50.14,5.20
+Sub-Saharan Africa,SSF,2023,urban,549338949,52.72,86.18,32.03,50.31,4.89
+Sub-Saharan Africa,SSF,2024,urban,569500550,52.76,86.51,32.19,50.60,4.75
+Sub-Saharan Africa,SSF,2000,rural,458427232,6.47,30.47,12.61,14.97,42.37
+Sub-Saharan Africa,SSF,2001,rural,467603260,6.65,31.25,12.81,15.21,41.77
+Sub-Saharan Africa,SSF,2002,rural,476913489,6.90,32.06,13.11,15.55,41.10
+Sub-Saharan Africa,SSF,2003,rural,486302331,7.17,32.90,13.42,15.90,40.44
+Sub-Saharan Africa,SSF,2004,rural,495803086,7.44,33.76,13.74,16.26,39.79
+Sub-Saharan Africa,SSF,2005,rural,505525755,7.75,34.68,14.12,16.74,39.04
+Sub-Saharan Africa,SSF,2006,rural,515395835,8.09,35.61,14.50,17.22,38.29
+Sub-Saharan Africa,SSF,2007,rural,525966502,8.46,36.55,14.87,17.71,37.55
+Sub-Saharan Africa,SSF,2008,rural,536308149,8.87,37.52,15.26,18.23,36.76
+Sub-Saharan Africa,SSF,2009,rural,547275662,9.28,38.50,15.65,18.76,35.97
+Sub-Saharan Africa,SSF,2010,rural,558620258,9.71,39.48,16.05,19.30,35.16
+Sub-Saharan Africa,SSF,2011,rural,570068451,10.02,40.43,16.28,19.61,34.99
+Sub-Saharan Africa,SSF,2012,rural,581641977,10.47,41.41,16.66,20.16,34.20
+Sub-Saharan Africa,SSF,2013,rural,593338563,10.93,42.40,17.03,20.71,33.40
+Sub-Saharan Africa,SSF,2014,rural,604871942,11.42,43.39,17.41,21.28,32.58
+Sub-Saharan Africa,SSF,2015,rural,616454626,11.93,44.35,17.79,21.84,31.73
+Sub-Saharan Africa,SSF,2016,rural,628106482,12.45,45.28,18.16,22.40,30.88
+Sub-Saharan Africa,SSF,2017,rural,639755395,12.98,46.28,18.57,23.02,29.81
+Sub-Saharan Africa,SSF,2018,rural,651579221,13.53,47.24,18.94,23.58,28.96
+Sub-Saharan Africa,SSF,2019,rural,663648583,14.08,48.18,19.31,24.15,28.10
+Sub-Saharan Africa,SSF,2020,rural,675566145,14.64,49.11,19.68,24.71,27.24
+Sub-Saharan Africa,SSF,2021,rural,687105402,15.21,50.06,20.10,25.34,26.34
+Sub-Saharan Africa,SSF,2022,rural,698152988,15.73,51.01,20.54,26.03,25.47
+Sub-Saharan Africa,SSF,2023,rural,709470523,16.26,51.96,20.79,26.62,23.99
+Sub-Saharan Africa,SSF,2024,rural,720435736,16.73,52.89,21.07,27.09,23.16
+South Asia,SAS,2000,total,1237185482,41.04,81.20,9.68,16.65,65.70
+South Asia,SAS,2001,total,1260149056,42.34,81.73,11.35,19.05,63.08
+South Asia,SAS,2002,total,1282584796,43.67,82.36,13.08,21.62,60.44
+South Asia,SAS,2003,total,1304347790,45.01,82.99,15.25,24.20,57.81
+South Asia,SAS,2004,total,1325950587,46.37,83.62,17.42,26.79,55.20
+South Asia,SAS,2005,total,1346886384,47.83,84.25,19.44,29.44,52.60
+South Asia,SAS,2006,total,1367187349,49.32,84.88,21.47,32.10,50.01
+South Asia,SAS,2007,total,1386949456,50.81,85.51,23.56,34.78,47.43
+South Asia,SAS,2008,total,1406047164,52.31,86.14,25.66,37.48,44.87
+South Asia,SAS,2009,total,1425370200,53.82,86.77,27.77,40.19,42.31
+South Asia,SAS,2010,total,1444967010,55.34,87.39,29.90,42.93,39.78
+South Asia,SAS,2011,total,1464372623,56.87,88.01,32.04,45.68,37.25
+South Asia,SAS,2012,total,1483553073,58.42,88.63,34.19,48.45,34.72
+South Asia,SAS,2013,total,1501661991,59.97,89.26,36.36,51.22,32.22
+South Asia,SAS,2014,total,1519839246,61.53,89.88,38.58,54.03,29.72
+South Asia,SAS,2015,total,1537370078,63.11,90.49,40.81,56.85,27.22
+South Asia,SAS,2016,total,1555111864,64.69,91.11,43.06,59.69,24.73
+South Asia,SAS,2017,total,1572520427,66.28,91.73,45.31,62.54,22.26
+South Asia,SAS,2018,total,1589164714,67.88,92.34,47.53,65.41,19.81
+South Asia,SAS,2019,total,1605412986,69.48,92.95,49.75,68.29,17.36
+South Asia,SAS,2020,total,1621073417,71.09,93.55,51.88,71.09,14.91
+South Asia,SAS,2021,total,1634785356,72.71,94.16,53.99,73.86,12.53
+South Asia,SAS,2022,total,1648009565,74.33,94.76,56.08,76.62,10.19
+South Asia,SAS,2023,total,1662580579,75.94,95.35,58.17,79.38,7.87
+South Asia,SAS,2024,total,1677384532,77.55,95.94,60.06,81.96,5.83
+South Asia,SAS,2000,urban,334549616,68.50,92.06,28.49,47.31,23.05
+South Asia,SAS,2001,urban,344483391,69.07,92.20,29.01,48.27,22.05
+South Asia,SAS,2002,urban,354793879,69.64,92.42,29.79,49.65,21.05
+South Asia,SAS,2003,urban,365514680,70.21,92.63,30.59,51.04,20.05
+South Asia,SAS,2004,urban,376711162,70.77,92.84,31.39,52.45,19.05
+South Asia,SAS,2005,urban,388165050,71.40,93.05,32.19,53.91,18.06
+South Asia,SAS,2006,urban,399802901,72.02,93.26,33.01,55.40,17.06
+South Asia,SAS,2007,urban,411570279,72.65,93.47,33.97,56.91,16.07
+South Asia,SAS,2008,urban,423347302,73.29,93.68,34.95,58.45,15.08
+South Asia,SAS,2009,urban,435317551,73.92,93.89,35.96,60.01,14.10
+South Asia,SAS,2010,urban,447415112,74.55,94.10,36.98,61.60,13.12
+South Asia,SAS,2011,urban,459079567,75.19,94.31,38.02,63.22,12.14
+South Asia,SAS,2012,urban,469883660,75.83,94.53,39.08,64.86,11.15
+South Asia,SAS,2013,urban,480537503,76.47,94.74,40.16,66.51,10.17
+South Asia,SAS,2014,urban,491205677,77.11,94.96,41.27,68.18,9.19
+South Asia,SAS,2015,urban,501767381,77.75,95.17,42.39,69.87,8.21
+South Asia,SAS,2016,urban,512459339,78.40,95.39,43.54,71.58,7.22
+South Asia,SAS,2017,urban,523089292,79.04,95.60,44.68,73.31,6.24
+South Asia,SAS,2018,urban,533539478,79.69,95.82,45.83,75.06,5.25
+South Asia,SAS,2019,urban,544011312,80.34,96.03,47.01,76.83,4.27
+South Asia,SAS,2020,urban,554408168,80.99,96.25,48.21,78.61,3.29
+South Asia,SAS,2021,urban,564143122,81.64,96.46,49.44,80.41,2.32
+South Asia,SAS,2022,urban,573733964,82.29,96.68,50.68,82.22,1.35
+South Asia,SAS,2023,urban,584183689,82.95,96.90,51.95,84.04,0.39
+South Asia,SAS,2024,urban,594848506,83.60,97.12,52.81,85.41,0.08
+South Asia,SAS,2000,rural,902635866,30.99,77.22,2.80,5.37,81.26
+South Asia,SAS,2001,rural,915665665,32.41,77.83,4.79,8.15,78.26
+South Asia,SAS,2002,rural,927790917,33.85,78.55,6.77,10.96,75.27
+South Asia,SAS,2003,rural,938833110,35.32,79.28,9.35,13.79,72.29
+South Asia,SAS,2004,rural,949239425,36.80,80.00,11.94,16.65,69.31
+South Asia,SAS,2005,rural,958721334,38.42,80.74,14.35,19.57,66.33
+South Asia,SAS,2006,rural,967384448,40.08,81.47,16.78,22.52,63.35
+South Asia,SAS,2007,rural,975379177,41.76,82.21,19.25,25.50,60.36
+South Asia,SAS,2008,rural,982699862,43.47,82.96,21.74,28.51,57.37
+South Asia,SAS,2009,rural,990052649,45.19,83.70,24.26,31.56,54.38
+South Asia,SAS,2010,rural,997551898,46.94,84.45,26.80,34.63,51.38
+South Asia,SAS,2011,rural,1005293056,48.71,85.20,29.37,37.74,48.38
+South Asia,SAS,2012,rural,1013669413,50.51,85.96,31.97,40.89,45.36
+South Asia,SAS,2013,rural,1021124488,52.34,86.72,34.60,44.04,42.37
+South Asia,SAS,2014,rural,1028633569,54.19,87.48,37.31,47.25,39.34
+South Asia,SAS,2015,rural,1035602697,56.07,88.24,40.05,50.49,36.31
+South Asia,SAS,2016,rural,1042652525,57.97,89.01,42.83,53.77,33.27
+South Asia,SAS,2017,rural,1049431135,59.89,89.78,45.63,57.07,30.23
+South Asia,SAS,2018,rural,1055625236,61.84,90.56,48.39,60.40,27.20
+South Asia,SAS,2019,rural,1061401674,63.81,91.33,51.17,63.77,24.15
+South Asia,SAS,2020,rural,1066665249,65.81,92.11,53.84,67.01,21.08
+South Asia,SAS,2021,rural,1070642234,67.84,92.89,56.47,70.23,18.08
+South Asia,SAS,2022,rural,1074275601,69.89,93.67,59.09,73.44,15.11
+South Asia,SAS,2023,rural,1078396890,71.95,94.45,61.71,76.66,12.16
+South Asia,SAS,2024,rural,1082536026,74.02,95.22,64.28,79.88,9.24
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2000,total,494819297,62.13,85.05,34.63,63.80,14.68
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2001,total,506443695,62.29,85.34,35.04,64.04,14.50
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2002,total,518158386,62.36,85.60,35.37,64.30,14.37
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2003,total,530308165,62.46,85.87,35.77,64.59,14.18
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2004,total,543111239,62.64,86.22,36.47,65.46,13.64
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2005,total,556290926,62.84,86.42,37.08,66.40,13.08
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2006,total,569968615,63.06,86.77,37.86,67.40,12.53
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2007,total,583753483,63.31,87.17,38.77,68.42,11.98
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2008,total,597820638,63.49,87.61,39.60,69.41,11.34
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2009,total,612158224,63.63,87.95,40.37,70.37,10.82
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2010,total,624926930,63.79,88.28,41.14,71.34,10.31
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2011,total,639161826,63.93,88.62,41.92,72.31,9.79
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2012,total,653383907,64.08,88.96,42.68,73.30,9.26
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2013,total,667551280,64.27,89.32,43.73,75.28,8.72
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2014,total,680781013,64.48,89.67,44.57,76.26,8.19
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2015,total,694326206,64.71,90.05,45.42,77.27,7.67
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2016,total,707164046,64.95,90.42,46.59,78.27,6.84
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2017,total,719066530,65.10,90.77,47.69,79.21,7.37
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2018,total,730541770,65.22,91.11,48.77,80.08,6.84
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2019,total,742875008,65.31,91.45,49.86,80.91,6.33
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2020,total,756444812,65.36,91.79,50.95,81.73,5.82
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2021,total,767821703,65.40,92.08,52.00,82.42,5.35
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2022,total,782624274,65.51,92.41,53.12,83.22,4.86
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2023,total,798208427,65.58,92.66,53.84,83.44,4.41
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2024,total,813423908,65.62,92.90,54.44,83.66,3.95
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2000,urban,240959373,75.85,95.62,50.86,84.08,1.29
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2001,urban,248223919,75.82,95.68,51.05,84.18,1.28
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2002,urban,255295256,75.74,95.73,51.23,84.30,1.26
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2003,urban,262585311,75.67,95.78,51.44,84.43,1.25
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2004,urban,270524464,75.66,95.86,51.84,84.74,1.19
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2005,urban,278763815,75.66,95.59,52.20,85.15,1.14
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2006,urban,287180991,75.72,95.62,52.69,85.62,1.09
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2007,urban,295851597,75.79,95.68,53.27,86.10,1.03
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2008,urban,304815793,75.77,95.74,53.75,86.56,0.98
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2009,urban,313915201,75.71,95.79,54.16,86.99,0.93
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2010,urban,321862013,75.68,95.83,54.57,87.39,0.88
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2011,urban,331410071,75.64,95.88,54.98,87.86,0.82
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2012,urban,342059771,75.60,95.94,55.36,88.32,0.76
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2013,urban,353437865,75.58,96.01,55.78,88.79,0.70
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2014,urban,363038770,75.57,96.09,56.30,89.24,0.65
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2015,urban,372473694,75.59,96.17,56.85,89.70,0.59
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2016,urban,381243424,75.62,96.25,57.70,90.16,0.53
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2017,urban,389043287,75.55,96.31,58.49,90.58,0.48
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2018,urban,396358920,75.45,96.37,59.20,90.92,0.42
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2019,urban,404495917,75.33,96.43,59.91,91.18,0.37
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2020,urban,413650865,75.15,96.48,60.62,91.45,0.32
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2021,urban,421019045,74.96,96.52,61.28,91.65,0.27
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2022,urban,431545764,74.85,96.57,62.01,91.94,0.23
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2023,urban,442629033,74.73,96.61,62.63,92.03,0.19
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2024,urban,453158887,74.57,96.65,63.09,92.13,0.14
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2000,rural,253859924,49.12,75.19,19.23,45.75,26.68
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2001,rural,258219776,49.29,75.58,19.65,45.93,26.55
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2002,rural,262863130,49.38,75.94,19.98,46.17,26.42
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2003,rural,267722854,49.52,76.33,20.41,46.44,26.19
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2004,rural,272586775,49.74,76.82,21.23,47.62,25.31
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2005,rural,277527111,49.97,77.35,21.90,48.84,24.43
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2006,rural,282787624,50.19,77.89,22.79,50.14,23.52
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2007,rural,287901886,50.45,78.52,23.83,51.46,22.63
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2008,rural,293004845,50.68,79.13,24.84,52.76,21.76
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2009,rural,298243023,50.88,79.68,25.82,54.03,20.89
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2010,rural,303064917,51.10,80.24,26.81,55.34,20.01
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2011,rural,307751755,51.31,80.79,27.85,56.63,19.13
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2012,rural,311324136,51.53,81.29,28.88,57.86,18.28
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2013,rural,314113415,51.79,81.80,30.46,59.66,17.43
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2014,rural,317742243,52.08,82.35,31.46,61.00,16.51
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2015,rural,321852512,52.38,82.94,32.47,62.44,15.55
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2016,rural,325920622,52.70,83.56,33.82,63.92,14.35
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2017,rural,330023243,52.98,84.16,35.17,65.37,14.49
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2018,rural,334182850,53.24,84.77,36.55,66.80,13.51
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2019,rural,338379091,53.48,85.39,37.99,68.22,12.54
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2020,rural,342793947,53.69,86.01,39.43,69.62,11.61
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2021,rural,346802658,53.89,86.55,40.82,70.84,10.71
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2022,rural,351078510,54.11,87.12,42.27,72.11,9.81
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2023,rural,355579394,54.26,87.56,42.94,72.35,8.97
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2024,rural,360265021,54.39,87.99,43.60,72.61,8.09
+Europe and Central Asia,ECS,2000,total,865392479,86.46,96.80,76.81,95.35,0.10
+Europe and Central Asia,ECS,2001,total,866590696,86.58,96.85,76.39,94.79,0.10
+Europe and Central Asia,ECS,2002,total,868234843,86.75,96.92,72.28,92.72,0.08
+Europe and Central Asia,ECS,2003,total,870529446,86.94,97.00,72.45,92.87,0.08
+Europe and Central Asia,ECS,2004,total,873069464,87.31,97.04,72.73,93.03,0.07
+Europe and Central Asia,ECS,2005,total,875563919,88.40,97.14,73.02,93.19,0.07
+Europe and Central Asia,ECS,2006,total,878167479,88.74,97.19,73.27,93.37,0.06
+Europe and Central Asia,ECS,2007,total,880656346,89.08,97.25,73.60,93.65,0.06
+Europe and Central Asia,ECS,2008,total,884224673,89.41,97.29,73.94,93.92,0.06
+Europe and Central Asia,ECS,2009,total,887741127,89.73,97.34,74.28,94.18,0.05
+Europe and Central Asia,ECS,2010,total,890990370,90.02,97.37,74.64,94.44,0.05
+Europe and Central Asia,ECS,2011,total,893017870,90.31,97.39,75.01,94.68,0.05
+Europe and Central Asia,ECS,2012,total,896531085,90.57,97.42,75.37,94.93,0.04
+Europe and Central Asia,ECS,2013,total,899906925,90.85,97.46,75.74,95.18,0.04
+Europe and Central Asia,ECS,2014,total,903542567,91.01,97.49,76.12,95.42,0.04
+Europe and Central Asia,ECS,2015,total,907509731,91.16,97.54,76.51,95.67,0.04
+Europe and Central Asia,ECS,2016,total,911570863,91.37,97.60,76.94,95.92,0.03
+Europe and Central Asia,ECS,2017,total,915061040,91.58,97.65,77.38,96.16,0.03
+Europe and Central Asia,ECS,2018,total,918418443,91.77,97.71,77.82,96.39,0.03
+Europe and Central Asia,ECS,2019,total,921946719,91.97,97.77,78.26,96.61,0.03
+Europe and Central Asia,ECS,2020,total,923677463,92.12,97.83,78.60,96.82,0.02
+Europe and Central Asia,ECS,2021,total,924492206,92.22,97.87,78.93,96.98,0.02
+Europe and Central Asia,ECS,2022,total,924804431,92.32,97.94,79.25,97.14,0.02
+Europe and Central Asia,ECS,2023,total,925584145,92.39,97.98,79.56,97.30,0.02
+Europe and Central Asia,ECS,2024,total,929491105,92.47,97.99,80.20,97.44,0.02
+Europe and Central Asia,ECS,2000,urban,594152285,93.90,98.73,81.78,97.59,0.03
+Europe and Central Asia,ECS,2001,urban,596788835,93.94,98.74,81.66,97.48,0.02
+Europe and Central Asia,ECS,2002,urban,599584303,94.00,98.75,76.31,95.42,0.02
+Europe and Central Asia,ECS,2003,urban,602827733,94.06,98.76,76.42,95.47,0.02
+Europe and Central Asia,ECS,2004,urban,605947897,94.10,98.74,76.66,95.53,0.02
+Europe and Central Asia,ECS,2005,urban,609091772,94.51,98.74,76.91,95.60,0.02
+Europe and Central Asia,ECS,2006,urban,612663429,94.54,98.72,77.12,95.68,0.02
+Europe and Central Asia,ECS,2007,urban,616173880,94.56,98.70,77.46,95.87,0.02
+Europe and Central Asia,ECS,2008,urban,620409953,94.57,98.68,77.79,96.07,0.01
+Europe and Central Asia,ECS,2009,urban,624546585,94.57,98.66,78.13,96.26,0.01
+Europe and Central Asia,ECS,2010,urban,628888979,94.56,98.62,78.47,96.45,0.01
+Europe and Central Asia,ECS,2011,urban,632394529,94.55,98.59,78.82,96.64,0.01
+Europe and Central Asia,ECS,2012,urban,637884631,94.54,98.56,79.17,96.83,0.01
+Europe and Central Asia,ECS,2013,urban,645039394,94.54,98.52,79.52,97.02,0.01
+Europe and Central Asia,ECS,2014,urban,652691588,94.57,98.48,79.86,97.22,0.01
+Europe and Central Asia,ECS,2015,urban,659633296,94.60,98.49,80.22,97.41,0.01
+Europe and Central Asia,ECS,2016,urban,664803103,94.71,98.51,80.62,97.60,0.01
+Europe and Central Asia,ECS,2017,urban,668345161,94.82,98.52,81.04,97.79,0.01
+Europe and Central Asia,ECS,2018,urban,672096760,94.93,98.54,81.47,97.98,0.00
+Europe and Central Asia,ECS,2019,urban,676344466,95.05,98.56,81.84,98.15,0.00
+Europe and Central Asia,ECS,2020,urban,678839253,95.13,98.58,82.18,98.32,0.00
+Europe and Central Asia,ECS,2021,urban,680620114,95.17,98.59,82.51,98.47,0.00
+Europe and Central Asia,ECS,2022,urban,681802663,95.21,98.63,82.73,98.60,0.00
+Europe and Central Asia,ECS,2023,urban,683419179,95.25,98.66,82.98,98.74,0.00
+Europe and Central Asia,ECS,2024,urban,687458334,95.27,98.66,83.28,98.88,0.00
+Europe and Central Asia,ECS,2000,rural,271240194,70.15,91.64,65.93,90.02,0.30
+Europe and Central Asia,ECS,2001,rural,269801861,70.34,91.76,64.76,88.55,0.28
+Europe and Central Asia,ECS,2002,rural,268650540,70.63,91.93,63.29,86.28,0.23
+Europe and Central Asia,ECS,2003,rural,267701713,70.92,92.12,63.52,86.63,0.22
+Europe and Central Asia,ECS,2004,rural,267121567,71.88,92.31,63.80,86.97,0.21
+Europe and Central Asia,ECS,2005,rural,266472147,74.35,92.74,64.07,87.32,0.20
+Europe and Central Asia,ECS,2006,rural,265504050,75.29,92.92,64.34,87.75,0.19
+Europe and Central Asia,ECS,2007,rural,264482466,76.25,93.12,64.58,88.20,0.18
+Europe and Central Asia,ECS,2008,rural,263814720,77.21,93.31,64.82,88.64,0.17
+Europe and Central Asia,ECS,2009,rural,263194542,78.17,93.50,65.07,89.05,0.15
+Europe and Central Asia,ECS,2010,rural,262101391,79.07,93.63,65.38,89.47,0.15
+Europe and Central Asia,ECS,2011,rural,260623341,79.96,93.77,65.71,89.88,0.14
+Europe and Central Asia,ECS,2012,rural,258646454,80.84,93.93,66.04,90.29,0.12
+Europe and Central Asia,ECS,2013,rural,254867531,81.70,94.16,66.39,90.69,0.11
+Europe and Central Asia,ECS,2014,rural,250850979,82.10,94.33,66.74,91.08,0.09
+Europe and Central Asia,ECS,2015,rural,247876435,82.48,94.48,67.16,91.43,0.08
+Europe and Central Asia,ECS,2016,rural,246767760,82.87,94.62,67.58,91.74,0.07
+Europe and Central Asia,ECS,2017,rural,246715879,83.27,94.76,67.98,92.02,0.07
+Europe and Central Asia,ECS,2018,rural,246321683,83.59,94.90,68.34,92.26,0.06
+Europe and Central Asia,ECS,2019,rural,245602253,83.90,95.06,68.86,92.49,0.06
+Europe and Central Asia,ECS,2020,rural,244838210,84.13,95.21,69.13,92.70,0.06
+Europe and Central Asia,ECS,2021,rural,243872092,84.33,95.35,69.34,92.86,0.06
+Europe and Central Asia,ECS,2022,rural,243001768,84.48,95.48,69.84,93.03,0.05
+Europe and Central Asia,ECS,2023,rural,242164966,84.58,95.53,70.19,93.20,0.05
+Europe and Central Asia,ECS,2024,rural,242032771,84.72,95.57,71.69,93.17,0.04
+East Asia and Pacific,EAS,2000,total,2050149617,68.40,81.42,20.12,60.87,7.22
+East Asia and Pacific,EAS,2001,total,2068682053,68.95,81.85,20.63,61.66,6.99
+East Asia and Pacific,EAS,2002,total,2086144389,70.00,83.02,21.39,63.47,6.61
+East Asia and Pacific,EAS,2003,total,2102761941,70.64,83.79,23.11,65.12,6.30
+East Asia and Pacific,EAS,2004,total,2118747885,71.26,84.55,24.91,66.75,5.99
+East Asia and Pacific,EAS,2005,total,2134573057,71.87,85.30,26.80,68.37,5.68
+East Asia and Pacific,EAS,2006,total,2150688938,72.46,86.02,28.75,69.97,5.39
+East Asia and Pacific,EAS,2007,total,2167046538,73.02,86.72,30.79,71.58,5.09
+East Asia and Pacific,EAS,2008,total,2183472438,73.57,87.41,32.89,73.17,4.80
+East Asia and Pacific,EAS,2009,total,2199148703,74.11,88.08,35.04,74.74,4.51
+East Asia and Pacific,EAS,2010,total,2214613815,74.62,88.71,37.25,76.29,4.23
+East Asia and Pacific,EAS,2011,total,2230826576,75.11,89.29,39.50,77.81,3.95
+East Asia and Pacific,EAS,2012,total,2249081393,75.57,89.84,41.78,79.31,3.67
+East Asia and Pacific,EAS,2013,total,2267072102,76.02,90.38,44.12,80.79,3.39
+East Asia and Pacific,EAS,2014,total,2284385542,76.45,90.90,46.52,82.26,3.12
+East Asia and Pacific,EAS,2015,total,2300844269,65.14,91.40,48.97,83.71,2.85
+East Asia and Pacific,EAS,2016,total,2317076058,65.88,91.89,51.44,85.15,2.59
+East Asia and Pacific,EAS,2017,total,2333475520,66.61,92.35,53.94,86.57,2.35
+East Asia and Pacific,EAS,2018,total,2347576325,67.33,92.82,56.48,87.97,2.09
+East Asia and Pacific,EAS,2019,total,2359762190,68.03,93.25,59.06,89.35,1.83
+East Asia and Pacific,EAS,2020,total,2369425740,68.70,93.67,60.07,90.70,1.58
+East Asia and Pacific,EAS,2021,total,2375127430,69.36,94.22,61.06,92.04,1.34
+East Asia and Pacific,EAS,2022,total,2379626828,69.98,94.80,62.03,93.25,1.12
+East Asia and Pacific,EAS,2023,total,2384451199,70.56,95.21,62.93,94.37,0.88
+East Asia and Pacific,EAS,2024,total,2388329183,75.23,95.27,63.64,94.78,0.72
+East Asia and Pacific,EAS,2000,urban,853566288,81.31,96.25,32.42,76.64,2.55
+East Asia and Pacific,EAS,2001,urban,881578982,81.34,96.36,32.59,77.44,2.46
+East Asia and Pacific,EAS,2002,urban,913073799,81.34,96.44,32.64,78.29,2.31
+East Asia and Pacific,EAS,2003,urban,945219058,81.34,96.53,34.80,79.09,2.20
+East Asia and Pacific,EAS,2004,urban,974918815,81.35,96.60,36.99,79.89,2.11
+East Asia and Pacific,EAS,2005,urban,1004121309,81.35,96.68,39.23,80.70,2.01
+East Asia and Pacific,EAS,2006,urban,1034865318,81.35,96.75,41.50,81.53,1.91
+East Asia and Pacific,EAS,2007,urban,1068460364,81.34,96.83,43.83,82.39,1.81
+East Asia and Pacific,EAS,2008,urban,1096493308,81.33,96.90,46.19,83.25,1.72
+East Asia and Pacific,EAS,2009,urban,1127485074,81.32,96.97,48.56,84.11,1.63
+East Asia and Pacific,EAS,2010,urban,1152013398,81.31,96.99,50.96,84.96,1.55
+East Asia and Pacific,EAS,2011,urban,1199408476,81.62,97.04,53.40,85.85,1.43
+East Asia and Pacific,EAS,2012,urban,1230246710,81.93,97.07,55.86,86.72,1.35
+East Asia and Pacific,EAS,2013,urban,1262666572,82.25,97.10,58.35,87.59,1.26
+East Asia and Pacific,EAS,2014,urban,1293251864,82.57,97.13,60.86,88.46,1.17
+East Asia and Pacific,EAS,2015,urban,1328123570,82.88,97.16,63.40,89.35,1.08
+East Asia and Pacific,EAS,2016,urban,1362259858,83.20,97.19,65.90,90.25,0.99
+East Asia and Pacific,EAS,2017,urban,1395504896,83.53,97.22,68.42,91.15,0.90
+East Asia and Pacific,EAS,2018,urban,1428536016,83.85,97.26,70.95,92.06,0.81
+East Asia and Pacific,EAS,2019,urban,1457001091,84.15,97.29,73.49,92.97,0.72
+East Asia and Pacific,EAS,2020,urban,1477909246,84.45,97.32,73.82,93.86,0.64
+East Asia and Pacific,EAS,2021,urban,1501916996,84.74,97.33,74.14,94.76,0.55
+East Asia and Pacific,EAS,2022,urban,1515414168,85.01,97.34,74.48,95.56,0.48
+East Asia and Pacific,EAS,2023,urban,1526632082,85.26,97.30,74.74,96.21,0.29
+East Asia and Pacific,EAS,2024,urban,1537473201,85.31,97.28,74.90,96.37,0.22
+East Asia and Pacific,EAS,2000,rural,1196583329,,70.66,11.54,45.13,11.20
+East Asia and Pacific,EAS,2001,rural,1187103071,,70.93,11.93,45.56,10.99
+East Asia and Pacific,EAS,2002,rural,1173070590,,71.83,12.84,47.69,10.56
+East Asia and Pacific,EAS,2003,rural,1157542883,,72.75,13.83,49.65,10.21
+East Asia and Pacific,EAS,2004,rural,1143829070,,73.67,14.88,51.62,9.83
+East Asia and Pacific,EAS,2005,rural,1130451748,,74.59,16.01,53.60,9.45
+East Asia and Pacific,EAS,2006,rural,1115823620,,75.51,17.20,55.58,9.08
+East Asia and Pacific,EAS,2007,rural,1098586174,,76.43,18.48,57.59,8.73
+East Asia and Pacific,EAS,2008,rural,1086979130,,77.35,19.80,59.61,8.33
+East Asia and Pacific,EAS,2009,rural,1071663629,,78.26,21.17,61.64,7.95
+East Asia and Pacific,EAS,2010,rural,1062600417,,79.18,22.59,63.68,7.52
+East Asia and Pacific,EAS,2011,rural,1031418100,,80.02,24.06,65.69,7.21
+East Asia and Pacific,EAS,2012,rural,1018834683,,80.87,25.58,67.74,6.78
+East Asia and Pacific,EAS,2013,rural,1004405530,,81.70,27.15,69.79,6.36
+East Asia and Pacific,EAS,2014,rural,991133678,,82.54,28.78,71.86,5.92
+East Asia and Pacific,EAS,2015,rural,972720699,42.37,83.37,30.45,73.91,5.50
+East Asia and Pacific,EAS,2016,rural,954816200,42.82,84.19,32.19,75.96,5.07
+East Asia and Pacific,EAS,2017,rural,937970624,43.26,85.01,33.97,78.01,4.65
+East Asia and Pacific,EAS,2018,rural,919040309,43.71,85.81,35.80,80.02,4.20
+East Asia and Pacific,EAS,2019,rural,902761099,44.14,86.61,37.68,82.08,3.73
+East Asia and Pacific,EAS,2020,rural,891516494,44.57,87.41,39.01,84.16,3.25
+East Asia and Pacific,EAS,2021,rural,873210434,45.00,88.62,40.33,86.22,2.78
+East Asia and Pacific,EAS,2022,rural,864212660,45.38,89.98,41.65,88.18,2.32
+East Asia and Pacific,EAS,2023,rural,857819117,45.72,91.05,42.97,90.16,1.98
+East Asia and Pacific,EAS,2024,rural,850855982,57.66,91.11,44.01,90.96,1.66
+Latin America and the Caribbean,LCN,2000,total,520272118,70.17,91.14,29.86,75.31,9.72
+Latin America and the Caribbean,LCN,2001,total,527572583,70.45,91.50,30.12,76.01,9.26
+Latin America and the Caribbean,LCN,2002,total,534691591,70.73,91.87,30.36,76.70,8.80
+Latin America and the Caribbean,LCN,2003,total,541643365,70.99,92.22,30.99,77.39,8.35
+Latin America and the Caribbean,LCN,2004,total,548455563,71.25,92.56,31.67,78.07,7.91
+Latin America and the Caribbean,LCN,2005,total,555120780,71.88,92.89,32.36,78.80,7.46
+Latin America and the Caribbean,LCN,2006,total,561751999,72.14,93.21,33.07,79.49,6.68
+Latin America and the Caribbean,LCN,2007,total,568345245,72.39,93.50,34.01,80.18,6.29
+Latin America and the Caribbean,LCN,2008,total,574908733,72.68,93.78,34.97,80.87,5.91
+Latin America and the Caribbean,LCN,2009,total,581388129,72.96,94.05,35.97,81.55,5.53
+Latin America and the Caribbean,LCN,2010,total,587752505,73.25,94.32,36.98,82.24,5.15
+Latin America and the Caribbean,LCN,2011,total,594086829,73.53,94.59,38.16,82.92,4.78
+Latin America and the Caribbean,LCN,2012,total,600420316,73.78,94.86,39.38,83.59,4.42
+Latin America and the Caribbean,LCN,2013,total,606683307,74.26,95.11,40.63,84.25,4.06
+Latin America and the Caribbean,LCN,2014,total,612849401,74.73,95.36,41.91,84.90,3.71
+Latin America and the Caribbean,LCN,2015,total,618868462,75.20,95.60,43.23,85.55,3.51
+Latin America and the Caribbean,LCN,2016,total,624737786,75.66,95.84,44.29,86.20,3.15
+Latin America and the Caribbean,LCN,2017,total,630414986,76.10,95.86,44.95,86.19,2.79
+Latin America and the Caribbean,LCN,2018,total,635778081,76.56,96.16,46.01,86.83,2.46
+Latin America and the Caribbean,LCN,2019,total,640962372,77.01,96.40,47.06,87.46,2.14
+Latin America and the Caribbean,LCN,2020,total,645498187,77.45,96.68,48.04,88.07,1.87
+Latin America and the Caribbean,LCN,2021,total,649236092,77.86,96.97,49.17,88.70,1.59
+Latin America and the Caribbean,LCN,2022,total,653108131,78.23,97.18,50.23,89.35,1.27
+Latin America and the Caribbean,LCN,2023,total,657616519,78.63,97.40,50.76,89.89,1.14
+Latin America and the Caribbean,LCN,2024,total,662185635,78.96,97.55,51.22,90.34,0.70
+Latin America and the Caribbean,LCN,2000,urban,393145153,79.69,97.09,31.34,83.06,3.14
+Latin America and the Caribbean,LCN,2001,urban,400828782,79.75,97.19,31.54,83.47,3.01
+Latin America and the Caribbean,LCN,2002,urban,408243716,79.81,97.29,31.72,83.89,2.88
+Latin America and the Caribbean,LCN,2003,urban,415394280,79.87,97.40,32.34,84.32,2.75
+Latin America and the Caribbean,LCN,2004,urban,422285741,79.93,97.50,33.02,84.75,2.62
+Latin America and the Caribbean,LCN,2005,urban,428924442,80.27,97.61,33.71,85.22,2.48
+Latin America and the Caribbean,LCN,2006,urban,435381924,80.33,97.71,34.41,85.67,2.34
+Latin America and the Caribbean,LCN,2007,urban,441781926,80.40,97.79,35.40,86.13,2.21
+Latin America and the Caribbean,LCN,2008,urban,448145595,80.48,97.86,36.41,86.59,2.07
+Latin America and the Caribbean,LCN,2009,urban,454433531,80.56,97.96,37.44,87.05,1.94
+Latin America and the Caribbean,LCN,2010,urban,460629603,80.64,98.05,38.49,87.52,1.80
+Latin America and the Caribbean,LCN,2011,urban,466784244,80.73,98.15,39.73,87.99,1.66
+Latin America and the Caribbean,LCN,2012,urban,472949828,80.79,98.24,41.01,88.45,1.53
+Latin America and the Caribbean,LCN,2013,urban,479131206,81.11,98.34,42.32,88.92,1.39
+Latin America and the Caribbean,LCN,2014,urban,485287035,81.43,98.44,43.67,89.38,1.26
+Latin America and the Caribbean,LCN,2015,urban,491384405,81.76,98.53,45.04,89.85,1.12
+Latin America and the Caribbean,LCN,2016,urban,497392014,82.10,98.63,46.11,90.32,0.98
+Latin America and the Caribbean,LCN,2017,urban,503251040,82.43,98.74,47.19,90.78,0.85
+Latin America and the Caribbean,LCN,2018,urban,508743588,82.76,98.90,48.22,91.25,0.71
+Latin America and the Caribbean,LCN,2019,urban,514226822,83.09,98.99,49.22,91.70,0.57
+Latin America and the Caribbean,LCN,2020,urban,519221907,83.40,99.08,50.14,92.14,0.49
+Latin America and the Caribbean,LCN,2021,urban,523506247,83.68,99.15,51.15,92.64,0.36
+Latin America and the Caribbean,LCN,2022,urban,527892494,83.96,99.21,52.09,93.04,0.30
+Latin America and the Caribbean,LCN,2023,urban,532955467,84.26,99.30,52.49,93.38,0.25
+Latin America and the Caribbean,LCN,2024,urban,538169416,84.50,99.32,52.89,93.69,0.13
+Latin America and the Caribbean,LCN,2000,rural,127126965,40.84,71.80,,48.89,28.34
+Latin America and the Caribbean,LCN,2001,rural,126743801,41.25,72.70,,50.01,27.28
+Latin America and the Caribbean,LCN,2002,rural,126447875,41.67,73.63,,51.13,26.21
+Latin America and the Caribbean,LCN,2003,rural,126249085,42.10,74.55,,52.25,25.13
+Latin America and the Caribbean,LCN,2004,rural,126169822,42.52,75.44,,53.35,24.07
+Latin America and the Caribbean,LCN,2005,rural,126196338,43.62,76.39,,54.68,22.89
+Latin America and the Caribbean,LCN,2006,rural,126370075,44.06,77.24,,55.81,21.38
+Latin America and the Caribbean,LCN,2007,rural,126563319,44.50,78.10,,56.96,20.35
+Latin America and the Caribbean,LCN,2008,rural,126763138,45.05,78.95,,58.11,19.32
+Latin America and the Caribbean,LCN,2009,rural,126954598,45.61,79.71,,59.28,18.29
+Latin America and the Caribbean,LCN,2010,rural,127122902,46.17,80.48,,60.47,17.25
+Latin America and the Caribbean,LCN,2011,rural,127302585,46.74,81.30,,61.66,16.20
+Latin America and the Caribbean,LCN,2012,rural,127470488,47.30,82.11,,62.85,15.16
+Latin America and the Caribbean,LCN,2013,rural,127552101,47.94,82.87,,64.02,14.12
+Latin America and the Caribbean,LCN,2014,rural,127562366,48.59,83.63,,65.17,13.10
+Latin America and the Caribbean,LCN,2015,rural,127484057,49.17,84.37,,66.32,12.22
+Latin America and the Caribbean,LCN,2016,rural,127345772,49.72,85.07,,67.45,11.18
+Latin America and the Caribbean,LCN,2017,rural,127163946,50.21,85.60,,68.32,10.15
+Latin America and the Caribbean,LCN,2018,rural,127034493,50.79,86.33,,69.48,9.14
+Latin America and the Caribbean,LCN,2019,rural,126735550,51.38,87.04,,70.60,8.13
+Latin America and the Caribbean,LCN,2020,rural,126276280,51.96,87.98,,71.71,7.17
+Latin America and the Caribbean,LCN,2021,rural,125729845,52.53,89.08,,72.91,6.15
+Latin America and the Caribbean,LCN,2022,rural,125215637,52.94,89.85,,74.04,5.24
+Latin America and the Caribbean,LCN,2023,rural,124661052,53.34,90.49,,75.17,4.89
+Latin America and the Caribbean,LCN,2024,rural,124016219,53.70,91.09,,76.00,3.25
+North America,NAC,2000,total,312909691,,,94.54,99.87,0.00
+North America,NAC,2001,total,316051677,,,94.57,99.87,0.00
+North America,NAC,2002,total,319046534,,,94.59,99.87,0.00
+North America,NAC,2003,total,321812780,,,94.65,99.87,0.00
+North America,NAC,2004,total,324806660,,,94.71,99.87,0.00
+North America,NAC,2005,total,327822042,95.41,98.96,94.77,99.87,0.00
+North America,NAC,2006,total,331013939,95.41,98.96,94.82,99.87,0.00
+North America,NAC,2007,total,334183103,95.42,98.96,94.87,99.86,0.00
+North America,NAC,2008,total,337404564,95.42,98.96,94.92,99.85,0.00
+North America,NAC,2009,total,340465163,95.42,98.96,94.97,99.84,0.00
+North America,NAC,2010,total,343447854,95.57,99.03,95.01,99.84,0.00
+North America,NAC,2011,total,346242415,95.72,99.10,95.04,99.81,0.00
+North America,NAC,2012,total,349116140,95.87,99.17,95.07,99.78,0.00
+North America,NAC,2013,total,351870848,96.02,99.24,95.09,99.75,0.00
+North America,NAC,2014,total,354755155,96.17,99.30,95.13,99.72,0.00
+North America,NAC,2015,total,357583083,96.32,99.37,95.16,99.70,0.00
+North America,NAC,2016,total,360527592,96.46,99.44,95.19,99.67,0.00
+North America,NAC,2017,total,363217262,96.61,99.50,95.22,99.64,0.00
+North America,NAC,2018,total,365666028,96.75,99.56,95.25,99.62,0.00
+North America,NAC,2019,total,367908829,96.89,99.62,95.27,99.59,0.00
+North America,NAC,2020,total,369671124,97.03,99.68,95.30,99.56,0.00
+North America,NAC,2021,total,370404678,97.17,99.74,95.33,99.54,0.00
+North America,NAC,2022,total,373011185,97.31,99.80,95.37,99.52,0.00
+North America,NAC,2023,total,376868838,97.40,99.80,95.37,99.51,0.00
+North America,NAC,2024,total,381330762,97.40,99.80,95.39,99.51,0.00
+North America,NAC,2000,urban,247306883,96.46,99.71,94.37,99.85,0.00
+North America,NAC,2001,urban,250524119,96.46,99.71,94.39,99.85,0.00
+North America,NAC,2002,urban,253661597,96.46,99.71,94.42,99.85,0.00
+North America,NAC,2003,urban,256624151,96.46,99.71,94.48,99.85,0.00
+North America,NAC,2004,urban,259748128,96.46,99.71,94.55,99.85,0.00
+North America,NAC,2005,urban,262842137,96.45,99.71,94.61,99.85,0.00
+North America,NAC,2006,urban,266002975,96.44,99.70,94.67,99.85,0.00
+North America,NAC,2007,urban,269056934,96.44,99.69,94.73,99.84,0.00
+North America,NAC,2008,urban,272048074,96.43,99.68,94.78,99.83,0.00
+North America,NAC,2009,urban,274775288,96.42,99.67,94.83,99.82,0.00
+North America,NAC,2010,urban,277280148,96.50,99.68,94.88,99.82,0.00
+North America,NAC,2011,urban,279555129,96.58,99.69,94.93,99.81,0.00
+North America,NAC,2012,urban,281854605,96.65,99.70,94.98,99.80,0.00
+North America,NAC,2013,urban,284017766,96.73,99.71,95.04,99.79,0.00
+North America,NAC,2014,urban,286238881,96.81,99.72,95.10,99.78,0.00
+North America,NAC,2015,urban,288361157,96.89,99.73,95.15,99.77,0.00
+North America,NAC,2016,urban,290519227,96.97,99.74,95.21,99.77,0.00
+North America,NAC,2017,urban,292411383,97.05,99.75,95.26,99.76,0.00
+North America,NAC,2018,urban,294041610,97.12,99.75,95.32,99.75,0.00
+North America,NAC,2019,urban,295423957,97.20,99.76,95.37,99.74,0.00
+North America,NAC,2020,urban,296483261,97.28,99.77,95.42,99.73,0.00
+North America,NAC,2021,urban,297194338,97.36,99.78,95.47,99.72,0.00
+North America,NAC,2022,urban,299445803,97.43,99.78,95.53,99.72,0.00
+North America,NAC,2023,urban,302760257,97.51,99.79,95.55,99.72,0.00
+North America,NAC,2024,urban,306615982,97.51,99.78,95.57,99.71,0.00
+North America,NAC,2000,rural,65602808,,,,99.94,0.00
+North America,NAC,2001,rural,65527558,,,,99.93,0.00
+North America,NAC,2002,rural,65384937,,,,99.93,0.00
+North America,NAC,2003,rural,65188629,,,,99.94,0.00
+North America,NAC,2004,rural,65058532,,,,99.94,0.00
+North America,NAC,2005,rural,64979905,,95.97,,99.93,0.00
+North America,NAC,2006,rural,65010964,,95.97,,99.93,0.00
+North America,NAC,2007,rural,65126169,,95.97,,99.93,0.00
+North America,NAC,2008,rural,65356490,,95.97,,99.92,0.00
+North America,NAC,2009,rural,65689875,,95.97,,99.92,0.00
+North America,NAC,2010,rural,66167706,,96.27,,99.91,0.00
+North America,NAC,2011,rural,66687286,,96.57,,99.80,0.00
+North America,NAC,2012,rural,67261535,,96.87,,99.69,0.00
+North America,NAC,2013,rural,67853082,,97.17,,99.57,0.00
+North America,NAC,2014,rural,68516274,,97.47,,99.46,0.00
+North America,NAC,2015,rural,69221926,,97.77,,99.34,0.00
+North America,NAC,2016,rural,70008365,,98.07,,99.23,0.00
+North America,NAC,2017,rural,70805879,,98.37,,99.12,0.00
+North America,NAC,2018,rural,71624418,,98.67,,99.00,0.00
+North America,NAC,2019,rural,72484872,,98.97,,98.89,0.00
+North America,NAC,2020,rural,73187863,,99.27,,98.77,0.00
+North America,NAC,2021,rural,73210340,,99.58,,98.66,0.00
+North America,NAC,2022,rural,73565382,,99.86,,98.55,0.00
+North America,NAC,2023,rural,74108581,,99.85,,98.44,0.00
+North America,NAC,2024,rural,74714780,,99.85,,98.44,0.00

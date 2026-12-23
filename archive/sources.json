@@ -1,0 +1,205 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets)",
+  "note": "values.csv keeps countries, the world and the seven World Bank regions",
+  "files": [
+    {
+      "indicator": "SH.H2O.SMDW.ZS",
+      "name": "People using safely managed drinking water services (% of population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.SMDW.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1797568,
+      "sha256": "94913724aff262fa75a8a0247f2fbb06f95d625930bf38e19beb3a7ad95b24f8",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 3911
+    },
+    {
+      "indicator": "SH.H2O.SMDW.UR.ZS",
+      "name": "People using safely managed drinking water services, urban (% of urban population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.SMDW.UR.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1894641,
+      "sha256": "4553ed6e1f9f8504a1a163ddbc0146d931136c4f137fe660543a9eefc0325c5e",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 2785
+    },
+    {
+      "indicator": "SH.H2O.SMDW.RU.ZS",
+      "name": "People using safely managed drinking water services, rural (% of rural population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.SMDW.RU.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1889366,
+      "sha256": "eeebc4f291ed93e0b50327fca38731cac8e12656e42a4349b28cd6b1db394c7a",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 2260
+    },
+    {
+      "indicator": "SH.H2O.BASW.ZS",
+      "name": "People using at least basic drinking water services (% of population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.BASW.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1816406,
+      "sha256": "7381bf8dafa09c529a294e11c1ae0d385244d9e873bfc6b4af6cc3094975d94c",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 5404
+    },
+    {
+      "indicator": "SH.H2O.BASW.UR.ZS",
+      "name": "People using at least basic drinking water services, urban (% of urban population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.BASW.UR.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1916417,
+      "sha256": "d537ab16ff148f53f2e838b908a783c96f18cddd27aa0add638bde66327df1de",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 4738
+    },
+    {
+      "indicator": "SH.H2O.BASW.RU.ZS",
+      "name": "People using at least basic drinking water services, rural (% of rural population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.BASW.RU.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1914925,
+      "sha256": "cdb86a4f33385d3a0708cf2bb092b00d37ce7bcd003b3eb6efd90229e0b3aa6c",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 4462
+    },
+    {
+      "indicator": "SH.STA.SMSS.ZS",
+      "name": "People using safely managed sanitation services (% of population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.SMSS.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1769668,
+      "sha256": "dd3d13f06c9f92675f533e4d5ca9bf3ec4474dc63dd2ee15dcd3dd15f906e1e8",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 3769
+    },
+    {
+      "indicator": "SH.STA.SMSS.UR.ZS",
+      "name": "People using safely managed sanitation services, urban (% of urban population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.SMSS.UR.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1874873,
+      "sha256": "4342e7d26cf15aba6c12ad4ebbf74698e947a7f2563076056d2d5d2b7ae561d9",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 3267
+    },
+    {
+      "indicator": "SH.STA.SMSS.RU.ZS",
+      "name": "People using safely managed sanitation services, rural (% of rural population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.SMSS.RU.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1867139,
+      "sha256": "f297928fe929f1b431442bc0c32b7b85fb425883f471d050f35cbc9d300695de",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 2614
+    },
+    {
+      "indicator": "SH.STA.BASS.ZS",
+      "name": "People using at least basic sanitation services (% of population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.BASS.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1791435,
+      "sha256": "4da43d1224d8b246bc1c38b21f1851f292ad789e0c3ad4f83b842609b7d59604",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 5366
+    },
+    {
+      "indicator": "SH.STA.BASS.UR.ZS",
+      "name": "People using at least basic sanitation services, urban (% of urban population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.BASS.UR.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1893694,
+      "sha256": "80573238739716f6f9e988032c1f6e015e65fac2c6da933552c367d80c0e4382",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 4663
+    },
+    {
+      "indicator": "SH.STA.BASS.RU.ZS",
+      "name": "People using at least basic sanitation services, rural (% of rural population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.BASS.RU.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1891398,
+      "sha256": "0318172991d7ee76bc93b12a82db48c0d839b4aabc649164e87232490cf866d7",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 4369
+    },
+    {
+      "indicator": "SH.STA.ODFC.ZS",
+      "name": "People practicing open defecation (% of population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.ODFC.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1675027,
+      "sha256": "06992e0fe61d0cba658628ab157025561d06a162a3af814a0645be1fb903f384",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 5268
+    },
+    {
+      "indicator": "SH.STA.ODFC.UR.ZS",
+      "name": "People practicing open defecation, urban (% of urban population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.ODFC.UR.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1779776,
+      "sha256": "435e771c43ce2470fd2a0d3f2725dd82ad9b84fdbcf37e7fb8b93afe7be72c8e",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 4660
+    },
+    {
+      "indicator": "SH.STA.ODFC.RU.ZS",
+      "name": "People practicing open defecation, rural (% of rural population)",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.ODFC.RU.ZS?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1780180,
+      "sha256": "ef7323069fc9d67a4b932aa42c489fe5ad77fadfe751b97f59f979da22885aa9",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 4332
+    },
+    {
+      "indicator": "SP.POP.TOTL",
+      "name": "Population, total",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1391016,
+      "sha256": "1fafd3fb5094bbec3053849f5cdc163811662d807948033a84db9dc90b56673b",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 5850
+    },
+    {
+      "indicator": "SP.URB.TOTL",
+      "name": "Urban population",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1382176,
+      "sha256": "fc48123bee39bc3107996e84f92fad78161e8273269c2622d3ea44bd2f300c83",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 5850
+    },
+    {
+      "indicator": "SP.RUR.TOTL",
+      "name": "Rural population",
+      "licence": "CC BY-4.0",
+      "licenceUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.RUR.TOTL?format=json&per_page=30000&date=2000:2026",
+      "bytes": 1379775,
+      "sha256": "e7d5b7032021bc19c30cad9de25fb52fda9bad71126553f8bc4e9b7db59a7731",
+      "updatedByWorldBank": "2026-12-16",
+      "valuesKept": 5850
+    }
+  ]
+}

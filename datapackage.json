@@ -1,0 +1,664 @@
+{
+  "name": "drinking-water-and-sanitation",
+  "title": "Access to Drinking Water and Sanitation by Country",
+  "description": "The share of people with safely managed or at least basic drinking water and toilets, by country, each year since 2000. About 350 million people used no toilet in 2024, down from 1.3 billion in 2000.",
+  "keywords": [
+    "access to drinking water by country",
+    "access to sanitation by country",
+    "open defecation",
+    "safely managed drinking water",
+    "people without a toilet",
+    "WASH",
+    "sustainable development goal 6"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, World Development Indicators, water and sanitation",
+      "path": "https://data.worldbank.org/indicator/SH.STA.ODFC.ZS"
+    },
+    {
+      "title": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene",
+      "path": "https://washdata.org/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 1500,
+    "gate": {
+      "minRows": 100,
+      "maxKeyLoss": 0.05,
+      "dateField": "year"
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/drinking-water-and-sanitation.csv",
+      "name": "by-country",
+      "title": "Drinking water and sanitation by country, year and area",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as the World Bank names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter country code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Bank region.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "total for the whole country or region, or its urban or rural part.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "total",
+                "urban",
+                "rural"
+              ]
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "People living in that area that year, from the World Bank.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "safely_managed_water_pct",
+            "type": "number",
+            "description": "Share of people whose drinking water comes from an improved source on the premises, available when needed and free from faecal and priority chemical contamination. Blank where there is no estimate. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "at_least_basic_water_pct",
+            "type": "number",
+            "description": "Share of people with an improved source no more than 30 minutes away, there and back. Includes safely managed. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "safely_managed_sanitation_pct",
+            "type": "number",
+            "description": "Share of people with an improved toilet, not shared with other households, whose waste is safely disposed of on the spot or taken away and treated. Blank where there is no estimate. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "at_least_basic_sanitation_pct",
+            "type": "number",
+            "description": "Share of people with an improved toilet not shared with other households. Includes safely managed. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "open_defecation_pct",
+            "type": "number",
+            "description": "Share of people who use no toilet and relieve themselves in fields, bushes, open water or other open places. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year",
+          "area"
+        ]
+      }
+    },
+    {
+      "path": "data/regions.csv",
+      "name": "regions",
+      "title": "The same for the world and seven regions",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, or one of the World Bank's seven regions.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "World Bank code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "total for the whole country or region, or its urban or rural part.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "total",
+                "urban",
+                "rural"
+              ]
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "People living in that area that year, from the World Bank.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "safely_managed_water_pct",
+            "type": "number",
+            "description": "Share of people whose drinking water comes from an improved source on the premises, available when needed and free from faecal and priority chemical contamination. Blank where there is no estimate. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "at_least_basic_water_pct",
+            "type": "number",
+            "description": "Share of people with an improved source no more than 30 minutes away, there and back. Includes safely managed. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "safely_managed_sanitation_pct",
+            "type": "number",
+            "description": "Share of people with an improved toilet, not shared with other households, whose waste is safely disposed of on the spot or taken away and treated. Blank where there is no estimate. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "at_least_basic_sanitation_pct",
+            "type": "number",
+            "description": "Share of people with an improved toilet not shared with other households. Includes safely managed. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "open_defecation_pct",
+            "type": "number",
+            "description": "Share of people who use no toilet and relieve themselves in fields, bushes, open water or other open places. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "region_code",
+          "year",
+          "area"
+        ]
+      }
+    },
+    {
+      "path": "data/no-toilet-people.csv",
+      "name": "no-toilet-people",
+      "title": "Number of people who use no toilet: world, India, Sub-Saharan Africa and the rest",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "World, India, Sub-Saharan Africa, or the rest of the world. The last three add up to the world.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "people_millions",
+            "type": "number",
+            "description": "People who use no toilet, in millions: the share times the population. For the world, the sum of the seven regions.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "The same as a share of that place's people. Per cent.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "place"
+        ]
+      }
+    },
+    {
+      "path": "data/basic-drinking-water-latest.csv",
+      "name": "basic-drinking-water-latest",
+      "title": "At least basic drinking water in the newest year, lowest first",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank_from_lowest",
+            "type": "integer",
+            "description": "1 is the lowest share.",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as the World Bank names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter country code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "at_least_basic_water_pct",
+            "type": "number",
+            "description": "Share of people with at least basic drinking water. Per cent.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "safely_managed_water_pct",
+            "type": "number",
+            "description": "Share of people whose drinking water comes from an improved source on the premises, available when needed and free from faecal and priority chemical contamination. Blank where there is no estimate. Per cent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "country_code"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "no-toilet",
+      "title": "About 350 million people used no toilet in 2024, down from 1.3 billion in 2000. Most of the fall was in India",
+      "description": "Millions of people who relieve themselves outdoors, 2000 to 2024. In India the number went from about 770 million to about 98 million. In Africa south of the Sahara it only went from about 217 million to about 199 million, while the population almost doubled. WHO and UNICEF estimates, via the World Bank.",
+      "resources": [
+        "no-toilet-people"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "padding": {
+          "right": 10
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.people_millions)",
+            "as": "v"
+          },
+          {
+            "filter": "datum.place !== 'World'"
+          },
+          {
+            "calculate": "datum.place === 'Sub-Saharan Africa' ? datum.v : 0",
+            "as": "a"
+          },
+          {
+            "calculate": "datum.place === 'India' ? datum.v : 0",
+            "as": "b"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "sum",
+                "field": "a",
+                "as": "sa"
+              },
+              {
+                "op": "sum",
+                "field": "b",
+                "as": "sb"
+              }
+            ],
+            "groupby": [
+              "yr"
+            ]
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "calculate": "datum.place === 'Sub-Saharan Africa' ? 0 : datum.place === 'India' ? datum.sa : datum.sa + datum.sb",
+            "as": "y0"
+          },
+          {
+            "calculate": "datum.y0 + datum.v",
+            "as": "y1"
+          },
+          {
+            "calculate": "(datum.y0 + datum.y1) / 2",
+            "as": "mid"
+          },
+          {
+            "calculate": "datum.place + ' ' + format(datum.v, '.0f') + 'm'",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "nice": false,
+              "zero": false
+            },
+            "axis": {
+              "format": "d",
+              "tickCount": 6,
+              "grid": false
+            }
+          },
+          "color": {
+            "field": "place",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                "Sub-Saharan Africa",
+                "India",
+                "Rest of the world"
+              ],
+              "range": [
+                "#111827",
+                "#2563eb",
+                "#8b929d"
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "area",
+              "opacity": 0.9,
+              "stroke": "#ffffff",
+              "strokeWidth": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "y0",
+                "type": "quantitative",
+                "title": "Millions of people",
+                "axis": {
+                  "format": ",d",
+                  "tickCount": 7
+                },
+                "scale": {
+                  "domainMin": 0
+                }
+              },
+              "y2": {
+                "field": "y1"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 7,
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "mid",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lowest-basic-water",
+      "title": "In DR Congo, the Central African Republic and South Sudan, six in ten people or more lack basic drinking water",
+      "description": "The 15 lowest shares in 2024, among 202 countries and territories with a figure for that year. At least basic means a source such as a pipe, borehole or protected well, within a 30-minute round trip including the queue. It doesn't mean the water is safe to drink. WHO and UNICEF estimates, via the World Bank.",
+      "resources": [
+        "basic-drinking-water-latest"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 26
+        },
+        "padding": {
+          "right": 10
+        },
+        "transform": [
+          {
+            "calculate": "toNumber(datum.rank_from_lowest)",
+            "as": "rank"
+          },
+          {
+            "filter": "datum.rank <= 15"
+          },
+          {
+            "calculate": "toNumber(datum.at_least_basic_water_pct)",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.country === 'Congo, Dem. Rep.' ? 'DR Congo' : datum.country",
+            "as": "place"
+          },
+          {
+            "calculate": "format(datum.v, '.0f') + '%'",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "ascending"
+            },
+            "axis": {
+              "labelFontSize": 12,
+              "labelLimit": 220,
+              "ticks": false,
+              "domain": false,
+              "labelPadding": 8
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Share of people with at least basic drinking water, 2024 (%)",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            },
+            "axis": {
+              "tickCount": 5
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.v < 40",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "title": "Country"
+                },
+                {
+                  "field": "v",
+                  "title": "At least basic (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
